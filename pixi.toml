@@ -5,7 +5,7 @@
 
 [workspace]
 name = "rave-feedstock"
-version = "2026.9.10"  # conda-smithy version used to generate this file
+version = "2026.12.2"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/rave-feedstock"
 authors = ["@conda-forge/rave"]
 channels = ["conda-forge"]
@@ -29,6 +29,7 @@ description = "Lint the feedstock recipe"
 [feature.build.dependencies]
 conda-build = ">=26.3"
 conda-forge-ci-setup = "4.*"
+python = "3.14.*"
 rattler-build = "*"
 
 [feature.build.tasks.inspect-all]
@@ -64,33 +65,6 @@ description = "Debug rave-feedstock with variant linux_64_clhep2.4.4.0root_base6
 [feature.build.tasks."inspect-linux_64_clhep2.4.4.0root_base6.40.4"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0root_base6.40.4.yaml"
 description = "List contents of rave-feedstock packages built for variant linux_64_clhep2.4.4.0root_base6.40.4"
-[feature.build.tasks."build-linux_64_clhep2.4.7.1root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.36.14.yaml --target-platform linux-64"
-description = "Build rave-feedstock with variant linux_64_clhep2.4.7.1root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.1root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.36.14.yaml --target-platform linux-64"
-description = "Debug rave-feedstock with variant linux_64_clhep2.4.7.1root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.1root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.36.14.yaml"
-description = "List contents of rave-feedstock packages built for variant linux_64_clhep2.4.7.1root_base6.36.14"
-[feature.build.tasks."build-linux_64_clhep2.4.7.1root_base6.38.6"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.38.6.yaml --target-platform linux-64"
-description = "Build rave-feedstock with variant linux_64_clhep2.4.7.1root_base6.38.6 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.1root_base6.38.6"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.38.6.yaml --target-platform linux-64"
-description = "Debug rave-feedstock with variant linux_64_clhep2.4.7.1root_base6.38.6 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.1root_base6.38.6"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.38.6.yaml"
-description = "List contents of rave-feedstock packages built for variant linux_64_clhep2.4.7.1root_base6.38.6"
-[feature.build.tasks."build-linux_64_clhep2.4.7.1root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.40.4.yaml --target-platform linux-64"
-description = "Build rave-feedstock with variant linux_64_clhep2.4.7.1root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.1root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.40.4.yaml --target-platform linux-64"
-description = "Debug rave-feedstock with variant linux_64_clhep2.4.7.1root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.1root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.1root_base6.40.4.yaml"
-description = "List contents of rave-feedstock packages built for variant linux_64_clhep2.4.7.1root_base6.40.4"
 [feature.build.tasks."build-linux_64_clhep2.4.7.2root_base6.36.14"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2root_base6.36.14.yaml --target-platform linux-64"
 description = "Build rave-feedstock with variant linux_64_clhep2.4.7.2root_base6.36.14 directly (without setup scripts)"
@@ -145,33 +119,6 @@ description = "Debug rave-feedstock with variant linux_aarch64_clhep2.4.4.0root_
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0root_base6.40.4"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0root_base6.40.4.yaml"
 description = "List contents of rave-feedstock packages built for variant linux_aarch64_clhep2.4.4.0root_base6.40.4"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.1root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Build rave-feedstock with variant linux_aarch64_clhep2.4.7.1root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.1root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Debug rave-feedstock with variant linux_aarch64_clhep2.4.7.1root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.1root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.36.14.yaml"
-description = "List contents of rave-feedstock packages built for variant linux_aarch64_clhep2.4.7.1root_base6.36.14"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.1root_base6.38.6"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.38.6.yaml --target-platform linux-aarch64"
-description = "Build rave-feedstock with variant linux_aarch64_clhep2.4.7.1root_base6.38.6 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.1root_base6.38.6"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.38.6.yaml --target-platform linux-aarch64"
-description = "Debug rave-feedstock with variant linux_aarch64_clhep2.4.7.1root_base6.38.6 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.1root_base6.38.6"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.38.6.yaml"
-description = "List contents of rave-feedstock packages built for variant linux_aarch64_clhep2.4.7.1root_base6.38.6"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.1root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Build rave-feedstock with variant linux_aarch64_clhep2.4.7.1root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.1root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Debug rave-feedstock with variant linux_aarch64_clhep2.4.7.1root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.1root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.1root_base6.40.4.yaml"
-description = "List contents of rave-feedstock packages built for variant linux_aarch64_clhep2.4.7.1root_base6.40.4"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.7.2root_base6.36.14"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2root_base6.36.14.yaml --target-platform linux-aarch64"
 description = "Build rave-feedstock with variant linux_aarch64_clhep2.4.7.2root_base6.36.14 directly (without setup scripts)"
