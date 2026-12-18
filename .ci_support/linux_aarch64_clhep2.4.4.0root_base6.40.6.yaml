@@ -19,6 +19,6 @@ docker_image:
 libboost_devel:
 - '1.90'
 root_base:
-- 6.40.4
+- 6.40.6
 target_platform:
 - linux-aarch64
